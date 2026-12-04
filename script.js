@@ -10,8 +10,6 @@
 
   var dotsWrap = document.querySelector(".slide-dots");
   var current = 0;
-  var timer = null;
-  var DELAY = 5000;
 
   // Build one dot per slide.
   var dots = [];
@@ -22,7 +20,6 @@
       dot.setAttribute("aria-label", "Go to slide " + (i + 1));
       dot.addEventListener("click", function () {
         show(i);
-        restart();
       });
       dotsWrap.appendChild(dot);
       dots.push(dot);
@@ -42,16 +39,11 @@
   function next() { show(current + 1); }
   function prev() { show(current - 1); }
 
-  function restart() {
-    if (timer) clearInterval(timer);
-    if (slides.length > 1) timer = setInterval(next, DELAY);
-  }
-
+  // Slides change only when the visitor clicks — no auto-advance.
   var nextBtn = slideshow.querySelector(".slide-btn.next");
   var prevBtn = slideshow.querySelector(".slide-btn.prev");
-  if (nextBtn) nextBtn.addEventListener("click", function () { next(); restart(); });
-  if (prevBtn) prevBtn.addEventListener("click", function () { prev(); restart(); });
+  if (nextBtn) nextBtn.addEventListener("click", function () { next(); });
+  if (prevBtn) prevBtn.addEventListener("click", function () { prev(); });
 
   show(0);
-  restart();
 })();
