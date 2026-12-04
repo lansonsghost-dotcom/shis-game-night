@@ -353,3 +353,123 @@ a:focus-visible, .btn:focus-visible, .card:focus-visible,
   .slide-link { padding: 2.5rem 1.25rem; }
   .slide-link h3 { font-size: 1rem; }
 }
+
+/* ---------- Pixel art pass (business pages only: body.pixel) ----------
+   Chunky square corners, hard offset shadows, a pixel checker strip and
+   a subtle pixel-grid backdrop — the 8-bit cabinet look, kept calm:
+   nothing moves, nothing blinks. The Trivia Game page does not use
+   body.pixel, so its own theme is untouched. */
+body.pixel {
+  background-image:
+    linear-gradient(rgba(157, 107, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(157, 107, 255, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+body.pixel .hero-art {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin: 1.75rem auto 0;
+  image-rendering: pixelated;
+  border: 4px solid var(--purple-deep);
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.55);
+}
+body.pixel .pixel-strip {
+  height: 14px;
+  max-width: 760px;
+  margin: 0 auto 3rem;
+  background:
+    repeating-conic-gradient(var(--pink) 0% 25%, var(--purple-deep) 0% 50%)
+    0 0 / 28px 28px;
+  border: 3px solid #000;
+  opacity: 0.85;
+}
+body.pixel .card,
+body.pixel .promise,
+body.pixel .empty-state,
+body.pixel .slideshow {
+  border-radius: 0;
+  border-width: 3px;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.55);
+}
+body.pixel .btn,
+body.pixel .slide-cta {
+  border-radius: 0;
+  border: 3px solid #000;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6);
+}
+body.pixel .card .card-tag {
+  border-radius: 0;
+  border: 2px solid var(--purple-deep);
+}
+body.pixel .slide-btn {
+  border-radius: 0;
+  border: 3px solid #000;
+}
+body.pixel .slide-dots button {
+  border-radius: 0;
+  width: 0.8rem;
+  height: 0.8rem;
+}
+body.pixel .slideshow {
+  outline: 3px solid #000;
+  outline-offset: -3px;
+}
+
+/* ---------- Retro game show pass (business pages: body.pixel) ----------
+   A TV game-show stage in her pink / purple / black: a lit marquee sign
+   around the title, curtain folds and spotlights in the hero, a show-sign
+   plate on the tagline, and podium light strips on the cards. The bulbs
+   are lit but still — no chasing, no blinking (calm rule stands). */
+body.pixel .hero {
+  background:
+    repeating-linear-gradient(90deg, rgba(91, 46, 166, 0.28) 0 26px, transparent 26px 52px),
+    radial-gradient(560px 240px at 50% 0%, rgba(255, 93, 162, 0.16), transparent 70%),
+    radial-gradient(700px 300px at 50% 110%, rgba(157, 107, 255, 0.14), transparent 70%);
+}
+body.pixel .marquee {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 1.4rem 1.5rem 1.6rem;
+  background: rgba(10, 7, 16, 0.72);
+  border: 4px solid #000;
+  outline: 3px solid var(--purple);
+  outline-offset: -10px;
+  box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.55);
+}
+body.pixel .bulbs {
+  height: 18px;
+  margin: 0.2rem 0 1rem;
+  background-image: radial-gradient(circle, #ffe3f1 2.5px, var(--pink) 4px, rgba(255, 93, 162, 0.25) 6px, transparent 7px);
+  background-size: 30px 18px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
+body.pixel .marquee .bulbs:last-child { margin: 1rem 0 0.2rem; }
+body.pixel .hero h1 {
+  text-shadow: 3px 3px 0 var(--purple-deep), 7px 7px 0 rgba(0, 0, 0, 0.6);
+}
+body.pixel .hero h1 span {
+  text-shadow: 3px 3px 0 #7a1042, 7px 7px 0 rgba(0, 0, 0, 0.6);
+}
+body.pixel .tagline {
+  display: inline-block;
+  background: #000;
+  border: 3px solid var(--pink);
+  padding: 0.55rem 1rem 0.45rem;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6);
+}
+body.pixel .card { position: relative; overflow: hidden; }
+body.pixel .card::before {
+  content: "";
+  display: block;
+  height: 12px;
+  margin: -1.5rem -1.5rem 1.1rem;
+  background: repeating-linear-gradient(90deg, var(--pink) 0 16px, var(--purple-deep) 16px 32px);
+  border-bottom: 3px solid #000;
+}
+body.pixel .promise {
+  outline: 3px solid var(--purple);
+  outline-offset: -10px;
+}
