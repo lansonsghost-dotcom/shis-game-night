@@ -16,8 +16,7 @@
       <nav class="main-nav">
         <ul>
           <li><a href="../index.html">Home</a></li>
-          <li><a href="../games.html" class="active">Games</a></li>
-          <li><a href="../programs.html">Programs</a></li>
+          <li><a href="../games.html" class="active">Games/Programs</a></li>
           <li><a href="../index.html#about">About</a></li>
         </ul>
       </nav>
@@ -31,30 +30,37 @@
       <p class="lede">A trivia game program made for game night — gather your people, fire it up, and play. No internet needed: the Trivia Game runs 100% offline, right on your computer.</p>
     </section>
 
-    <!-- VIDEO — drag and drop: put a video file named demo.mp4 in this page's
-         videos/ folder (games/videos/demo.mp4) and it plays here automatically.
-         No code changes needed. Until a file is there, the "coming soon" note
-         below shows instead. Keep the file under 100 MB (GitHub's limit) —
-         a short demo clip is perfect. -->
-    <section aria-label="Gameplay video">
-      <div class="video-slot">
-        <video id="demo-video" controls preload="metadata" src="videos/demo.mp4" style="display:none"></video>
-        <p id="video-placeholder">Gameplay video coming soon</p>
+    <!-- PHOTOS — real screenshots from the game itself, pulled from the
+         game's own previews. More pictures can be added by dropping image
+         files into games/images/ and copying a figure block below. -->
+    <section aria-label="Pictures from the game">
+      <h2>See the game</h2>
+      <div class="gallery">
+        <figure>
+          <img src="images/menu.png" alt="Trivia Game main menu">
+          <figcaption>The main menu</figcaption>
+        </figure>
+        <figure>
+          <img src="images/stage.png" alt="The game-show stage with players at their podiums">
+          <figcaption>On stage, ready to play</figcaption>
+        </figure>
+        <figure>
+          <img src="images/question.png" alt="A trivia question round in play">
+          <figcaption>A question round</figcaption>
+        </figure>
+        <figure>
+          <img src="images/category.png" alt="Picking a question category">
+          <figcaption>Pick a category</figcaption>
+        </figure>
+        <figure>
+          <img src="images/settings.png" alt="Setting up the players">
+          <figcaption>Set up your players</figcaption>
+        </figure>
+        <figure>
+          <img src="images/winner.png" alt="The winner's screen at the end of the game">
+          <figcaption>The winner's screen</figcaption>
+        </figure>
       </div>
-      <script>
-        (function () {
-          var v = document.getElementById('demo-video');
-          var p = document.getElementById('video-placeholder');
-          v.addEventListener('loadedmetadata', function () {
-            v.style.display = '';
-            p.style.display = 'none';
-          });
-          v.addEventListener('error', function () {
-            v.style.display = 'none';
-            p.style.display = '';
-          }, true);
-        })();
-      </script>
     </section>
 
     <section>

@@ -80,6 +80,10 @@ a { color: #ffdf76; }
   color: #c5b5e2;
 }
 
+/* Photo gallery in the game's own colours. */
+.gallery img { border-color: #8b5cf6; }
+.gallery figcaption { color: #c5b5e2; }
+
 .card { background: #3b1d5e; border-color: #8b5cf6; }
 .card .card-tag { background: #382063; color: #ffdf76; }
 

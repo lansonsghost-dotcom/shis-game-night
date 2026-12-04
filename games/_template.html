@@ -14,7 +14,7 @@
      change the colors to fit THIS program, and update the <link> below
      to point at your new theme file.
   4. Add the new page to the site — three marked spots:
-     - games.html or programs.html: copy a card block.
+     - games.html (the combined Games/Programs page): copy a card block.
      - index.html: copy a slideshow slide block.
   5. When the product is live on Gumroad, paste its embed code
      where the GUMROAD EMBED comment sits below.
@@ -41,9 +41,7 @@
       <nav class="main-nav">
         <ul>
           <li><a href="../index.html">Home</a></li>
-          <!-- FILL IN: move class="active" to "Programs" instead if this is a program page. -->
-          <li><a href="../games.html" class="active">Games</a></li>
-          <li><a href="../programs.html">Programs</a></li>
+          <li><a href="../games.html" class="active">Games/Programs</a></li>
           <li><a href="../index.html#about">About</a></li>
         </ul>
       </nav>
@@ -59,29 +57,18 @@
       <p class="lede">FILL IN</p>
     </section>
 
-    <!-- VIDEO — drag and drop: put a video file named demo.mp4 in a videos/
-         folder next to this page and it plays here automatically. No code
-         changes needed. Until a file is there, the "coming soon" note below
-         shows instead. Keep the file under 100 MB (GitHub's limit). -->
-    <section aria-label="Video">
-      <div class="video-slot">
-        <video id="demo-video" controls preload="metadata" src="videos/demo.mp4" style="display:none"></video>
-        <p id="video-placeholder">Gameplay video coming soon</p>
+    <!-- PHOTOS — put picture files in an images/ folder next to this page
+         and list them below, one figure per picture, with a short caption.
+         Real screenshots from the program itself are best. -->
+    <section aria-label="Pictures">
+      <h2>See it</h2>
+      <div class="gallery">
+        <!-- FILL IN: one figure per picture. -->
+        <figure>
+          <img src="images/FILL-IN.png" alt="FILL IN">
+          <figcaption>FILL IN</figcaption>
+        </figure>
       </div>
-      <script>
-        (function () {
-          var v = document.getElementById('demo-video');
-          var p = document.getElementById('video-placeholder');
-          v.addEventListener('loadedmetadata', function () {
-            v.style.display = '';
-            p.style.display = 'none';
-          });
-          v.addEventListener('error', function () {
-            v.style.display = 'none';
-            p.style.display = '';
-          }, true);
-        })();
-      </script>
     </section>
 
     <section>
