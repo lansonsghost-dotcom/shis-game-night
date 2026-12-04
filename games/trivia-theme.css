@@ -1,0 +1,105 @@
+/* Trivia Game page theme — built from the game's OWN palette, taken from
+   src/config.py (COLOURS) in the trivia-game repo on 2026-12-04, at Dylan's
+   request: the page now wears the game's actual colors.
+   The game is a dark-purple game show with gold accents:
+     menu gradient  #1A0C33 (top) -> #3B1459 (bottom)
+     panels         #2D1B4D / #382063, cards #3B1D5E
+     borders        #8B5CF6 purple, #F5C542 gold, soft #4C2A82
+     gold accents   #F5C542, bright #FFD54A, gold text #FFDF76
+     text           #FFFFFF, soft #E8DEFF, muted #C5B5E2
+     buttons        #382063 bg, #432676 hover, #5D369E selected, #8B5CF6 border
+   Independent of the pink/purple/black business theme used on the
+   homepage, Games index, and Programs index.
+   Loaded AFTER ../style.css; these rules override on this page only. */
+
+:root {
+  --bg: #1a0c33;
+  --surface: #2d1b4d;
+  --surface-2: #382063;
+  --ink: #ffffff;
+  --muted: #c5b5e2;
+  --pink: #f5c542;
+  --pink-soft: #ffdf76;
+  --purple: #8b5cf6;
+  --purple-deep: #5d369e;
+  --accent-soft: #382063;
+  --border: #8b5cf6;
+}
+
+body {
+  /* The game's menu-screen gradient, top to bottom. */
+  background: linear-gradient(180deg, #1a0c33 0%, #3b1459 100%);
+  background-attachment: fixed;
+}
+
+.site-header { background: rgba(26, 12, 51, 0.96); border-bottom-color: #4c2a82; }
+.logo { color: #fff; }
+.logo span { color: #f5c542; }
+.main-nav a { color: var(--muted); }
+.main-nav a:hover { color: #ffdf76; }
+.main-nav a.active { color: #ffd54a; border-bottom-color: #f5c542; }
+
+h1 {
+  /* The game's menu title: bright gold fading to gold, top to bottom. */
+  background: linear-gradient(180deg, #ffd54a 0%, #f5c542 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #f5c542;
+  letter-spacing: 0.5px;
+}
+h2 { color: #e8deff; }
+
+a { color: #ffdf76; }
+
+.lede { color: #e8deff; }
+
+.promise {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.promise .promise-line { color: #f5c542; }
+.promise p { color: var(--ink); }
+
+.btn {
+  /* The game's buttons: purple panel, purple border, white text. */
+  background: #382063;
+  color: #ffffff;
+  border: 1px solid #8b5cf6;
+}
+.btn:hover { background: #432676; }
+
+.video-slot {
+  background: #1a0c33;
+  border: 1px solid #4c2a82;
+  color: #c5b5e2;
+}
+
+.card { background: #3b1d5e; border-color: #8b5cf6; }
+.card .card-tag { background: #382063; color: #ffdf76; }
+
+/* Game modes — styled like the game's answer buttons:
+   deep purple panel, purple border, gold letter up front. */
+.mode-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.75rem;
+}
+.mode-list li {
+  background: #2d1b4d;
+  border: 1px solid #8b5cf6;
+  border-radius: var(--radius);
+  padding: 0.7rem 1rem;
+  color: #ffffff;
+}
+.mode-list li:hover { background: #382063; }
+
+.site-footer {
+  background: rgba(26, 12, 51, 0.96);
+  border-top: 1px solid #4c2a82;
+  color: var(--muted);
+}
+.site-footer .footer-name { color: #fff; }

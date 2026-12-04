@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  PAGE TEMPLATE — Shi's Game Night
+  ============================================================
+  TO MAKE A NEW GAME OR PROGRAM PAGE:
+  1. Copy this file and rename it, e.g. games/my-new-game.html
+     (use lowercase words separated by hyphens).
+  2. Search this file for "FILL IN" and replace every marked spot.
+  3. Give the page its OWN theme, themed to this game/program itself.
+     Program pages do NOT use the pink/purple/black business theme —
+     that theme is only for the homepage, Games index, and Programs index.
+     Copy games/trivia-theme.css, rename it (e.g. games/my-new-game-theme.css),
+     change the colors to fit THIS program, and update the <link> below
+     to point at your new theme file.
+  4. Add the new page to the site — three marked spots:
+     - games.html or programs.html: copy a card block.
+     - index.html: copy a slideshow slide block.
+  5. When the product is live on Gumroad, paste its embed code
+     where the GUMROAD EMBED comment sits below.
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- FILL IN: page title, e.g. "My New Game — Shi's Game Night" -->
+  <title>FILL IN — Shi's Game Night</title>
+  <!-- FILL IN: one-sentence description of this game/program. -->
+  <meta name="description" content="FILL IN — a program from Shi's Game Night. 100% offline programs, one-time buy, no recurring fees.">
+  <link rel="stylesheet" href="../style.css">
+  <!-- FILL IN: point this at this page's OWN theme css (see step 3 above).
+       Each program page carries its own theme, themed to that program. -->
+  <link rel="stylesheet" href="trivia-theme.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="../index.html">Shi's <span>Game Night</span></a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <!-- FILL IN: move class="active" to "Programs" instead if this is a program page. -->
+          <li><a href="../games.html" class="active">Games</a></li>
+          <li><a href="../programs.html">Programs</a></li>
+          <li><a href="../index.html#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section>
+      <!-- FILL IN: the game/program name -->
+      <h1>FILL IN</h1>
+      <!-- FILL IN: one or two sentences — what it is. Keep to what is true of the program. -->
+      <p class="lede">FILL IN</p>
+    </section>
+
+    <!-- VIDEO — drag and drop: put a video file named demo.mp4 in a videos/
+         folder next to this page and it plays here automatically. No code
+         changes needed. Until a file is there, the "coming soon" note below
+         shows instead. Keep the file under 100 MB (GitHub's limit). -->
+    <section aria-label="Video">
+      <div class="video-slot">
+        <video id="demo-video" controls preload="metadata" src="videos/demo.mp4" style="display:none"></video>
+        <p id="video-placeholder">Gameplay video coming soon</p>
+      </div>
+      <script>
+        (function () {
+          var v = document.getElementById('demo-video');
+          var p = document.getElementById('video-placeholder');
+          v.addEventListener('loadedmetadata', function () {
+            v.style.display = '';
+            p.style.display = 'none';
+          });
+          v.addEventListener('error', function () {
+            v.style.display = 'none';
+            p.style.display = '';
+          }, true);
+        })();
+      </script>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <!-- FILL IN: details about this game/program. Only write what is true —
+           every program here runs 100% offline and is a one-time buy. -->
+      <p>FILL IN</p>
+      <p>Like every program at Shi's Game Night, it runs 100% offline and is a one-time buy: you pay once, the program is yours, and there are no recurring fees.</p>
+    </section>
+
+    <section class="promise">
+      <p class="promise-line">100% offline. One-time buy — the program is yours. No recurring fees.</p>
+      <!-- GUMROAD EMBED GOES HERE once this product is live on shianna12.gumroad.com -->
+      <p style="margin-top: 1.25rem;"><a class="btn" href="https://shianna12.gumroad.com">Get it on Gumroad</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-name">Shi's Game Night</p>
+    <p>Games and programs by Shianna Keiser.<br>
+    Buy on Gumroad: <a href="https://shianna12.gumroad.com">shianna12.gumroad.com</a></p>
+  </footer>
+
+</body>
+</html>
