@@ -40,6 +40,11 @@ body {
 .main-nav a.active { color: #ffd54a; border-bottom-color: #f5c542; }
 
 h1 {
+  /* The game's own title keeps the game's font, not the business pages'
+     retro display font from style.css. */
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  font-size: 2.4rem;
+  line-height: 1.2;
   /* The game's menu title: bright gold fading to gold, top to bottom. */
   background: linear-gradient(180deg, #ffd54a 0%, #f5c542 100%);
   -webkit-background-clip: text;
