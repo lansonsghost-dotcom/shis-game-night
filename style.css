@@ -313,6 +313,28 @@ a:focus-visible, .btn:focus-visible, .card:focus-visible,
 }
 .video-slot video { width: 100%; height: 100%; border-radius: var(--radius); }
 
+/* ---------- Photo gallery (game/program pages) ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 1rem;
+}
+.gallery figure { margin: 0; }
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.gallery figcaption {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+  text-align: center;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border);
