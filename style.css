@@ -28,6 +28,17 @@
   font-display: swap;
 }
 
+/* VT323 — the old terminal/monitor font. Softer than the arcade font,
+   so it can carry the in-between text (nav, taglines, captions) and
+   still give that retro screen feel. Also self-hosted. */
+@font-face {
+  font-family: "VT323";
+  src: url("fonts/vt323.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 * { box-sizing: border-box; }
 
 body {
@@ -78,7 +89,9 @@ a { color: var(--pink-soft); }
 .main-nav a {
   text-decoration: none;
   color: var(--muted);
-  font-weight: 600;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
   padding: 0.3rem 0.1rem;
 }
 .main-nav a:hover { color: var(--pink-soft); }
@@ -96,7 +109,7 @@ main {
 section { margin-bottom: 3rem; }
 h1 { font-family: "Press Start 2P", "Segoe UI", system-ui, sans-serif; font-size: 1.85rem; line-height: 1.55; margin: 0 0 1rem; }
 h2 { font-family: "Press Start 2P", "Segoe UI", system-ui, sans-serif; font-size: 1.02rem; line-height: 1.65; margin: 0 0 1.1rem; }
-.lede { font-size: 1.15rem; color: var(--muted); max-width: 42rem; }
+.lede { font-family: "VT323", "Courier New", monospace; font-size: 1.45rem; line-height: 1.45; color: var(--muted); max-width: 42rem; }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -147,7 +160,9 @@ h2 { font-family: "Press Start 2P", "Segoe UI", system-ui, sans-serif; font-size
   margin-top: 1.25rem;
   background: var(--pink);
   color: #1c0a18;
-  font-weight: 700;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
   padding: 0.55rem 1.2rem;
   border-radius: 999px;
 }
@@ -207,8 +222,9 @@ h2 { font-family: "Press Start 2P", "Segoe UI", system-ui, sans-serif; font-size
   display: inline-block;
   background: var(--accent-soft);
   color: #d9bfff;
-  font-size: 0.8rem;
-  font-weight: 700;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
   margin-bottom: 0.75rem;
@@ -234,8 +250,9 @@ h2 { font-family: "Press Start 2P", "Segoe UI", system-ui, sans-serif; font-size
   text-align: center;
 }
 .promise .promise-line {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: 2rem;
+  line-height: 1.35;
   color: var(--pink-soft);
   margin: 0 0 0.75rem;
 }
@@ -310,7 +327,8 @@ a:focus-visible, .btn:focus-visible, .card:focus-visible,
 }
 .gallery figcaption {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-family: "VT323", "Courier New", monospace;
+  font-size: 1.15rem;
   margin-top: 0.4rem;
   text-align: center;
 }
