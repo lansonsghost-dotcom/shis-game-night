@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lansonsghost-dotcom.github.io/shis-game-night/sitemap.xml

@@ -1,0 +1,267 @@
+/* Shi's Game Night — shared styles
+   Business theme: RETRO — black base, pink & purple accents.
+   Self-contained (no external fonts/assets). */
+
+:root {
+  --bg: #100c16;
+  --surface: #1c1429;
+  --surface-2: #251a38;
+  --ink: #f6f0fd;
+  --muted: #bda9d6;
+  --pink: #ff5da2;
+  --pink-soft: #ff8fbf;
+  --purple: #9d6bff;
+  --purple-deep: #5b2ea6;
+  --accent-soft: #2b1b47;
+  --border: #3d2b5c;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+a { color: var(--pink-soft); }
+
+/* ---------- Header / nav ---------- */
+.site-header {
+  background: rgba(16, 12, 22, 0.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: 0.2px;
+}
+.logo span { color: var(--pink); }
+.main-nav { margin-left: auto; }
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+}
+.main-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 0.3rem 0.1rem;
+}
+.main-nav a:hover { color: var(--pink-soft); }
+.main-nav a.active {
+  color: var(--pink-soft);
+  border-bottom: 3px solid var(--purple);
+}
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+section { margin-bottom: 3rem; }
+h1 { font-size: 2.4rem; line-height: 1.2; margin: 0 0 0.75rem; }
+h2 { font-size: 1.6rem; margin: 0 0 1rem; }
+.lede { font-size: 1.15rem; color: var(--muted); max-width: 42rem; }
+
+/* ---------- Hero ---------- */
+.hero {
+  text-align: center;
+  padding: 2.5rem 1rem 1rem;
+}
+.hero h1 span {
+  color: var(--pink);
+  text-shadow: 0 0 22px rgba(255, 93, 162, 0.35);
+}
+.hero .lede { margin: 0 auto; }
+
+/* ---------- Slideshow ---------- */
+.slideshow {
+  position: relative;
+  max-width: 760px;
+  margin: 1.5rem auto 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+.slide { display: none; }
+.slide.current { display: block; }
+.slide-link {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  padding: 3.5rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #170b26 0%, #4b1577 55%, #a11c74 100%);
+}
+.slide-link h3 { margin: 0 0 0.5rem; font-size: 2rem; }
+.slide-link p { margin: 0; opacity: 0.92; }
+.slide-cta {
+  display: inline-block;
+  margin-top: 1.25rem;
+  background: var(--pink);
+  color: #1c0a18;
+  font-weight: 700;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+}
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.88);
+  border: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #23202b;
+}
+.slide-btn:hover { background: #fff; }
+.slide-btn.prev { left: 0.75rem; }
+.slide-btn.next { right: 0.75rem; }
+.slide-dots { text-align: center; margin-top: 0.75rem; }
+.slide-dots button {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  border: none;
+  margin: 0 0.25rem;
+  background: #4a3866;
+  cursor: pointer;
+  padding: 0;
+}
+.slide-dots button.current { background: var(--pink); }
+
+/* ---------- Cards grid ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: var(--ink);
+  display: block;
+  transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+}
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  border-color: var(--purple);
+  transform: translateY(-2px);
+}
+.card h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.card p { margin: 0; color: var(--muted); }
+.card .card-tag {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: #d9bfff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+/* ---------- Empty state ---------- */
+.empty-state {
+  background: var(--surface);
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--muted);
+}
+.empty-state h3 { color: var(--ink); margin-top: 0; }
+
+/* ---------- About / promise ---------- */
+.promise {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+}
+.promise .promise-line {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--pink-soft);
+  margin: 0 0 0.75rem;
+}
+.promise p { max-width: 40rem; margin: 0 auto; color: var(--ink); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--pink);
+  color: #1c0a18;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+}
+.btn:hover { background: var(--pink-soft); }
+
+/* ---------- Video slot ---------- */
+.video-slot {
+  background: #0a0710;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 1.1rem;
+  text-align: center;
+  padding: 1rem;
+}
+.video-slot video { width: 100%; height: 100%; border-radius: var(--radius); }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  color: var(--muted);
+}
+.site-footer .footer-name { font-weight: 700; color: var(--ink); }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 640px) {
+  h1 { font-size: 1.9rem; }
+  .header-inner { justify-content: center; }
+  .main-nav { margin-left: 0; }
+  .slide-link { padding: 2.5rem 1.25rem; }
+  .slide-link h3 { font-size: 1.5rem; }
+}

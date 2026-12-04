@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shi's Game Night — Game Programs by Shianna Keiser</title>
+  <meta name="description" content="Shi's Game Night: game programs by Shianna Keiser — trivia games and more. 100% offline programs. One-time buy — the program is yours. No recurring fees.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Shi's <span>Game Night</span></a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero: the business -->
+    <section class="hero">
+      <h1>Shi's <span>Game Night</span></h1>
+      <p class="lede">Game programs made by Shianna Keiser — trivia games and more, made for game night. Buy a program once, and it's yours to play whenever you like.</p>
+    </section>
+
+    <!-- Slideshow: her games.
+         TO ADD A GAME: copy one whole <div class="slide">…</div> block below,
+         change the title, line, and link to the new game's page.
+         The arrows and dots update themselves. -->
+    <section aria-label="Featured games">
+      <div class="slideshow">
+        <!-- SLIDES START -->
+        <div class="slide">
+          <a class="slide-link" href="games/trivia-game.html">
+            <h3>Trivia Game</h3>
+            <p>A trivia game program for game night — runs 100% offline.</p>
+            <span class="slide-cta">See the game</span>
+          </a>
+        </div>
+        <!-- SLIDES END -->
+        <button class="slide-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
+        <button class="slide-btn next" type="button" aria-label="Next slide">&#8250;</button>
+      </div>
+      <div class="slide-dots"></div>
+    </section>
+
+    <!-- About: the promise -->
+    <section id="about" class="promise">
+      <p class="promise-line">100% offline programs. One-time buy — the program is yours. No recurring fees.</p>
+      <p>Every program at Shi's Game Night runs 100% offline — no internet connection needed to play. You buy it once, it is yours, and there are no subscriptions and no recurring fees. Ever.</p>
+      <p style="margin-top: 1.25rem;"><a class="btn" href="https://shianna12.gumroad.com">Visit the Gumroad store</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-name">Shi's Game Night</p>
+    <p>Games and programs by Shianna Keiser.<br>
+    Buy on Gumroad: <a href="https://shianna12.gumroad.com">shianna12.gumroad.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
